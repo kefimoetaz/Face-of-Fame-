@@ -162,10 +162,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👤 Contact
 
-**Name**: Your Name  
-**Email**: your.email@example.com  
-**Portfolio**: YourWebsite.com  
-**GitHub**: @yourusername
+**Name**: Kefi Moetaz  
+**Email**: kefiimoetaz@gmail.com  
+ 
+**GitHub**: @kefimoetaz
 
 ## 🙏 Acknowledgments
 
@@ -186,3 +186,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [ ] Custom AI influencer creation
 - [ ] Social media integration
 - [ ] Advanced analytics dashboard
+
